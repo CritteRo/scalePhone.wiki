@@ -1,4 +1,4 @@
-This app allows you to view messages sent by contacts (or regular text).
+This app allows you to view text for "todo" style items.
 App doesn't have buttons, but it needs specific data.
 
 ## How to create the app:
