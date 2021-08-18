@@ -17,3 +17,6 @@ TriggerEvent('scalePhone.BuildApp', appID, "gps", appName, 0, 0, openEvent, back
 * appNotification = integer = Notification number that shows in the corner of app icon. Only used on homepage
 * openEvent = string = name of the event that will be triggered when the app is opened.
 * backEvent = string = name of the event that will be triggered when the user TRIES to hit the back button on the phone. (this handles moving back on menues)
+
+## Screenshot:
+![gps](https://forum.cfx.re/uploads/default/original/4X/f/4/0/f40537686e8a2d5ba1d88c4aee7472b2df4ac005.png)
