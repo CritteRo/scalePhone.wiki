@@ -31,5 +31,10 @@ on 'BuildAppButton', -1 references a param that overrides an existing button. -1
 ]]--
 ```
 
+## How to remove buttons:
+```lua
+TriggerEvent('scalePhone.ResetAppButtons', appID) --removes all buttons from that appID
+```
+
 ## Screenshot:
 ![contacts](https://forum.cfx.re/uploads/default/original/4X/b/d/4/bd467b680273887b9beaa87a396fef6a699fa8ce.jpeg)
