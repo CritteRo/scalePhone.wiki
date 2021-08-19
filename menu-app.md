@@ -29,5 +29,5 @@ TriggerEvent('scalePhone.BuildAppButton', appID, {text = "buttonText", event = "
 ]]
 ```
 
-##Screenshot:
+## Screenshot:
 ![menu](https://forum.cfx.re/uploads/default/original/4X/1/f/f/1ff76705b2bf53be0e94a15742eaee6ad38f7cf3.png)
